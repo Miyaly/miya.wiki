@@ -1,0 +1,1 @@
+##[resources_needs](https://github.com/Miyaly/miya/blob/main/resource_needs%20(1).docx)
